@@ -1,0 +1,8 @@
+﻿.env
+*.faiss
+*.csv
+logs/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
